@@ -12,18 +12,19 @@ public class Pendu
         int nombre_erreurs = 0;
         int maximum_erreurs;
         char lettre_entree;
+        System.out.println(choisir_mot_secret(mots_possibles));
+        System.out.println(mots_possibles[0]);
+        
 
-        choisir_mot_secret(mots_possibles);
-
-        System.out.println("Entrez une lettre: ");
-        lettre_entree = clavier.next().charAt(0);
+        // System.out.println("Entrez une lettre: ");
+        // lettre_entree = clavier.next().charAt(0);
 
 
-        System.out.println(lettre_dans_mot(null, lettre_entree));
+        // System.out.println(lettre_dans_mot(null, lettre_entree));
 
-        //construire_affichage(mot_lettres);
+        // //construire_affichage(mot_lettres);
 
-        clavier.close();
+         clavier.close();
     }
 
     static char[] choisir_mot_secret(String[] mots_possibles)
@@ -34,31 +35,26 @@ public class Pendu
         return mot_lettres;
     }
 
-    // static String construire_affichage(char[] mot_lettres, String lettres_essayees)
-    // {
+//     static String construire_affichage(char[] mot_lettres, String lettres_essayees)
+//     {
+//         char[] affichage = new char[mot_lettres.length];
 
-    // }
+//     }
 
-    static boolean lettre_dans_mot(char[] mot_lettres, char lettre_entree)
-    {
-            for (int i = 0; i < mot_lettres.length; i++) {
-            if (mot_lettres[i] == lettre_entree) {
-                return true;
-            }
-        }
-        return false;
-        // for (char element : mot_lettres)
-        //     {
-        //         if(element == lettre_entree)
-        //         {
-        //             return true;
-        //         }
-        //     }
-        //     return false; // voir exercice 2_3 de l'atelier 4
-    }
+//     static boolean lettre_dans_mot(char[] mot_lettres, char lettre_entree)
+//     {
+//         for (char i : mot_lettres)
+//             {
+//                 if(i== lettre_entree)
+//                 {
+//                     return true;
+//                 }
+//             }
+//             return false; // voir exercice 2_3 de l'atelier 4
+//     }
 
-    // static boolean mot_est_complet(char[] mot_lettres, String lettres_essayees)
-    // {
+//     // static boolean mot_est_complet(char[] mot_lettres, String lettres_essayees)
+//     // {
         
-    // }
- }
+//     // }
+  }
